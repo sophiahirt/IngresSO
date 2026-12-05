@@ -4,6 +4,8 @@ Sistema desktop de **venda de ingressos**, feito em **Java Swing** com **Maven**
 
 O projeto foi desenvolvido para a disciplina de Programação, com a finalidade de aplicar conceitos de programação orientada a objetos, desenvolvimento de interfaces gráficas, manipulação de dados e integração com bancos de dados.
 
+Link do vídeo: https://youtu.be/fLbm7WwgTVk?feature=shared
+
 ![Java](https://img.shields.io/badge/Java-21-orange)
 ![Maven](https://img.shields.io/badge/Maven-build-blue)
 ![MySQL](https://img.shields.io/badge/MySQL-XAMPP-4479A1)
